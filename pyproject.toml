@@ -1,7 +1,7 @@
 [project]
 name = "yin-mcp"
-version = "0.1.0"
-description = "Add your description here"
+version = "0.5.0"
+description = "MCP server for the Hermes agent: home device control and help with easily forgotten tasks"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [

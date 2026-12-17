@@ -1,4 +1,8 @@
 from fastmcp import FastMCP
 
-mcp = FastMCP('Yin-MCP', 'MCP server ment to build for Hermes agent, tries to uses nature language to control home-devices and help annoying tasks that I may forget',
-              version=0.5)
+INSTRUCTIONS = (
+    "MCP server meant for the Hermes agent. It uses natural language to control "
+    "home devices and to help with annoying tasks that I may forget."
+)
+
+mcp = FastMCP("Yin-MCP", INSTRUCTIONS, version="0.5.0")
