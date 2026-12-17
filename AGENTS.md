@@ -55,6 +55,5 @@ async with Client(mcp) as client:
 - Functions under 30 lines; Google-style docstrings on public functions.
 - Tests use `pytest` with fixtures, never `unittest`. Mark slow tests with `@pytest.mark.slow`.
 - Paths and API keys come from environment variables or config files.
-- Conventional commits: `feat:`, `fix:`, `chore:`, `refactor:`.
 
 For FastMCP, start from https://gofastmcp.com/llms.txt. Check the installed FastMCP version, then read the relevant pages before writing code.
