@@ -4,7 +4,9 @@ Shared instructions for all coding agents working in this repository. `CLAUDE.md
 
 ## Project state
 
-Yin-MCP is intended to be a Python MCP server built on [FastMCP](https://gofastmcp.com) 4.x. **No server exists yet**: `main.py` is still the PyCharm sample script, and there are no tests. Update this file when the first server code lands.
+Yin-MCP is a Python MCP server for the Hermes agent, built on [FastMCP](https://gofastmcp.com) 4.x. `main.py` defines the server as `mcp`, but it has **no tools, prompts or resources yet**, and there are no tests. Update this file when the first tool lands.
+
+The version is set in both `pyproject.toml` and `main.py`; keep them in sync.
 
 ## Commands
 
@@ -13,10 +15,9 @@ Use `uv` for everything; never `pip` or `conda`.
 ```shell
 uv sync                  # create/update .venv from uv.lock
 uv add <package>         # add a dependency (updates pyproject.toml and uv.lock)
-uv run python main.py    # currently only prints a greeting
 ```
 
-Once a file defines a FastMCP server (shown here as `main.py`):
+Run and inspect the server. Use the `fastmcp` CLI: `main.py` has no `mcp.run()` call, so `uv run python main.py` exits without serving.
 
 ```shell
 uv run fastmcp run main.py                       # run the server
