@@ -5,6 +5,7 @@ description = "MCP server for the Hermes agent: home device control and help wit
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "asyncpg>=0.32.0",
     "fastmcp>=4.2.10",
     "sqlalchemy[asyncio]>=2.1.10",
 ]
